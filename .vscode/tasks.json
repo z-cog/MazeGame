@@ -1,0 +1,33 @@
+{
+    "tasks": [
+        {
+            "label": "build-opengl",
+            "type": "cppbuild",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-static",
+                "-static-libgcc",
+                "-static-libstdc++",
+                "-fdiagnostics-color=always",
+                "-I${workspaceFolder}/include",
+                "-L${workspaceFolder}/lib",
+                "${workspaceFolder}/src/main.cpp",
+                "${workspaceFolder}/src/glad.c",
+                "-lglfw3dll",
+                "-o",
+                "${workspaceFolder}/build/mazeGame0.5a.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ],
+    "version": "2.0.0"
+}
